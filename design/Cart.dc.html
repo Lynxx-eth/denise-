@@ -15,16 +15,16 @@ body{margin:0}
 .ct .fld{font:16px Jost,sans-serif;background:#1c1013;color:#f4e6e1;border:1px solid #4a2a30;padding:12px 14px;width:100%}
 .pf{display:flex;align-items:center;gap:10px;height:54px;padding:0 14px;border:1px solid #dfe4ef;border-radius:12px;background:#fff;transition:border-color .25s,box-shadow .25s}
 .pf:focus-within{border-color:#4f6df5;box-shadow:0 0 0 4px rgba(79,109,245,.14)}
-.pf input{flex:1;border:0;outline:0;background:none;font:600 16px Manrope,sans-serif;color:#111827;letter-spacing:.02em;height:100%}
+.pf input:focus-visible{outline:none}.pf input{flex:1;border:0;outline:0;background:none;font:600 16px Manrope,sans-serif;color:#111827;letter-spacing:.02em;height:100%}
 .pl{display:block;font:700 11px Manrope,sans-serif;letter-spacing:.12em;color:#5b6475;margin:0 0 8px}
-@keyframes ctin{from{transform:translateX(100%)}to{transform:none}}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes shake{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
-@keyframes print{from{transform:translateY(-100%)}to{transform:translateY(0)}}
-@keyframes floaty{0%,100%{transform:translateY(26px) rotate(-1.6deg)}50%{transform:translateY(12px) rotate(1.2deg)}}
-@keyframes tear{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(26px) rotate(-1.6deg)}}
-@keyframes led{50%{opacity:.25}}@keyframes stamp{0%{opacity:0;transform:scale(2.4) rotate(-14deg)}70%{opacity:1;transform:scale(.92) rotate(-7deg)}100%{transform:scale(1) rotate(-7deg)}}
-@keyframes fadein{from{opacity:0}to{opacity:1}}@keyframes ok{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
-.line{animation:rise .5s both}
+@keyframes ctin{from{transform:translateX(100%)}to{transform:none}}@keyframes ctRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes ctSpin{to{transform:rotate(360deg)}}@keyframes ctShake{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+@keyframes ctPrint{from{transform:translateY(-100%)}to{transform:translateY(0)}}
+@keyframes ctFloaty{0%,100%{transform:translateY(26px) rotate(-1.6deg)}50%{transform:translateY(12px) rotate(1.2deg)}}
+@keyframes ctTear{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(26px) rotate(-1.6deg)}}
+@keyframes ctLed{50%{opacity:.25}}@keyframes ctStamp{0%{opacity:0;transform:scale(2.4) rotate(-14deg)}70%{opacity:1;transform:scale(.92) rotate(-7deg)}100%{transform:scale(1) rotate(-7deg)}}
+@keyframes ctFade{from{opacity:0}to{opacity:1}}@keyframes ctOk{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.line{animation:ctRise .5s both}
 .paybtn{width:100%;height:58px;border:0;border-radius:14px;background:linear-gradient(180deg,#5d7cff,#3c5ce8);color:#fff;font:700 17px Manrope,sans-serif;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 14px 30px rgba(60,92,232,.35);transition:transform .2s,box-shadow .2s}.paybtn:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(60,92,232,.45)}
 @media(max-width:860px){.paygrid{flex-direction:column}.payleft{min-height:auto!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -113,8 +113,8 @@ body{margin:0}
 
 <!-- FULL-SCREEN CARD CHECKOUT -->
 <sc-if value="{{showPay}}" hint-placeholder-val="{{ false }}">
-<div style="position: fixed; inset: 0; z-index: 90; overflow-y: auto; background: radial-gradient(ellipse at 50% 0%, #1b2140, #0b0d18 60%); font-family: Manrope, system-ui, sans-serif; padding: clamp(10px, 3vw, 36px); animation: fadein .35s">
-<div style="max-width: 1180px; margin: 0 auto; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,.5); animation: rise .5s both">
+<div style="position: fixed; inset: 0; z-index: 90; overflow-y: auto; background: radial-gradient(ellipse at 50% 0%, #1b2140, #0b0d18 60%); font-family: Manrope, system-ui, sans-serif; padding: clamp(10px, 3vw, 36px); animation: ctFade .35s">
+<div style="max-width: 1180px; margin: 0 auto; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,.5); animation: ctRise .5s both">
 <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 16px 24px; border-bottom: 1px solid #eef0f5">
 <span style="width: 38px; height: 38px; border-radius: 11px; background: linear-gradient(160deg,#6d8cff,#3c5ce8); display: grid; place-items: center; color: #fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7Z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>
 <span style="font-weight: 800; letter-spacing: .14em; color: #111827">NAE'S</span><span style="letter-spacing: .14em; color: #9aa3b5; margin-left: -6px">CHECKOUT</span>
@@ -153,7 +153,7 @@ body{margin:0}
 </div>
 
 <sc-if value="{{payForm}}" hint-placeholder-val="{{ true }}">
-<div style="width: min(420px, 100%); background: #fff; border-radius: 16px; padding: 18px 20px; box-shadow: 0 10px 30px rgba(40,60,140,.08); animation: rise .5s .1s both">
+<div style="width: min(420px, 100%); background: #fff; border-radius: 16px; padding: 18px 20px; box-shadow: 0 10px 30px rgba(40,60,140,.08); animation: ctRise .5s .1s both">
 <p class="pl">YOUR ORDER</p>
 <sc-for list="{{summary}}" as="sm" hint-placeholder-count="2"><div style="display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; font-size: 14px; color: #111827"><span style="font-weight: 600">{{sm.label}}<span style="display: block; font-size: 12px; font-weight: 500; color: #8b93a6">{{sm.sub}}</span></span><span style="font-weight: 600">{{sm.total}}</span></div></sc-for>
 <div style="display: flex; justify-content: space-between; padding: 5px 0; font-size: 14px; font-weight: 600; color: #111827"><span>Delivery</span><span>{{delivery}}</span></div>
@@ -162,21 +162,21 @@ body{margin:0}
 </sc-if>
 
 <sc-if value="{{payBusy}}" hint-placeholder-val="{{ false }}">
-<div style="text-align: center; animation: rise .4s both">
-<span style="display: inline-block; width: 34px; height: 34px; border-radius: 50%; border: 3px solid #c9d3ee; border-top-color: #4f6df5; animation: spin .8s linear infinite"></span>
+<div style="text-align: center; animation: ctRise .4s both">
+<span style="display: inline-block; width: 34px; height: 34px; border-radius: 50%; border: 3px solid #c9d3ee; border-top-color: #4f6df5; animation: ctSpin .8s linear infinite"></span>
 <p style="margin: 10px 0 0; font-weight: 700; color: #111827">Authorising {{total}}</p>
 <p style="margin: 2px 0 0; font-size: 14px; color: #6b7280">Talking to your bank through Paystack</p>
 </div>
 </sc-if>
 <sc-if value="{{payDone}}" hint-placeholder-val="{{ false }}">
-<div style="text-align: center; animation: rise .4s both">
-<span style="display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #1fb573; color: #fff; animation: ok .5s both"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
+<div style="text-align: center; animation: ctRise .4s both">
+<span style="display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #1fb573; color: #fff; animation: ctOk .5s both"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span>
 <p style="margin: 10px 0 0; font-size: 22px; font-weight: 800; color: #111827">Paid {{total}}</p>
 <p style="margin: 2px 0 0; font-size: 14px; color: #6b7280">{{brand}} •••• {{last4}} · receipt printing now</p>
 </div>
 </sc-if>
 <sc-if value="{{payDeclined}}" hint-placeholder-val="{{ false }}">
-<div style="text-align: center; animation: rise .4s both">
+<div style="text-align: center; animation: ctRise .4s both">
 <p style="margin: 0; font-size: 20px; font-weight: 800; color: #b42318">Card declined</p>
 <p style="margin: 2px 0 0; font-size: 14px; color: #6b7280">Your bank said no. Try another card.</p>
 </div>
@@ -184,7 +184,7 @@ body{margin:0}
 </div>
 
 <sc-if value="{{payForm}}" hint-placeholder-val="{{ true }}">
-<form onSubmit="{{payNow}}" style="flex: 1 1 50%; padding: clamp(20px, 3vw, 44px); display: flex; flex-direction: column; gap: 18px; animation: rise .5s .15s both">
+<form onSubmit="{{payNow}}" style="flex: 1 1 50%; padding: clamp(20px, 3vw, 44px); display: flex; flex-direction: column; gap: 18px; animation: ctRise .5s .15s both">
 <div><h2 style="margin: 0; font-size: 28px; font-weight: 800; color: #111827; letter-spacing: -.01em">Payment details</h2><p style="margin: 4px 0 0; color: #6b7280">Enter your card to complete the transaction.</p></div>
 <div><label class="pl" for="pc-name">CARDHOLDER NAME</label><div class="pf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9aa3b5" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg><input id="pc-name" value="{{cHolder}}" onChange="{{onHolder}}" onFocus="{{focusFront}}" placeholder="Name on card" autocomplete="cc-name"></div></div>
 <div><label class="pl" for="pc-num">CARD NUMBER</label><div class="pf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9aa3b5" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"></rect><path d="M2 10h20"></path></svg><input id="pc-num" inputmode="numeric" value="{{cNumber}}" onChange="{{onNumber}}" onFocus="{{focusFront}}" placeholder="1234 1234 1234 1234" autocomplete="cc-number"><span style="font: italic 900 15px Manrope, sans-serif; color: #1e2a5a">{{brand}}</span></div></div>
@@ -212,11 +212,11 @@ body{margin:0}
 
 <!-- RECEIPT PRINTER -->
 <sc-if value="{{showReceipt}}" hint-placeholder-val="{{ false }}">
-<div style="position: fixed; inset: 0; z-index: 95; overflow-y: auto; background: radial-gradient(ellipse at 50% 10%, #2a1a20, #0b0708 65%); font-family: Jost, system-ui, sans-serif; color: #f4e6e1; animation: fadein .4s">
+<div style="position: fixed; inset: 0; z-index: 95; overflow-y: auto; background: radial-gradient(ellipse at 50% 10%, #2a1a20, #0b0708 65%); font-family: Jost, system-ui, sans-serif; color: #f4e6e1; animation: ctFade .4s">
 <div style="max-width: 520px; margin: 0 auto; padding: 40px 18px 60px; display: flex; flex-direction: column; align-items: center">
 <div style="position: relative; z-index: 2; width: 100%; max-width: 420px; height: 110px; border-radius: 22px 22px 14px 14px; background: linear-gradient(180deg, #3a3236, #1d181b); box-shadow: 0 30px 60px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.12)">
 <span style="position: absolute; left: 24px; top: 22px; font-family: 'Bodoni Moda', serif; font-size: 18px; color: #f0bfa9">NAE'S</span>
-<span style="position: absolute; right: 26px; top: 26px; display: flex; gap: 8px; align-items: center; font-size: 11px; color: #b8a19c">{{printerLabel}}<span style="width: 9px; height: 9px; border-radius: 50%; background: #3ee08f; box-shadow: 0 0 10px #3ee08f; animation: led .8s infinite"></span></span>
+<span style="position: absolute; right: 26px; top: 26px; display: flex; gap: 8px; align-items: center; font-size: 11px; color: #b8a19c">{{printerLabel}}<span style="width: 9px; height: 9px; border-radius: 50%; background: #3ee08f; box-shadow: 0 0 10px #3ee08f; animation: ctLed .8s infinite"></span></span>
 <span style="position: absolute; left: 30px; right: 30px; bottom: 16px; height: 10px; border-radius: 6px; background: #0a0809; box-shadow: inset 0 3px 6px #000"></span>
 </div>
 <div style="position: relative; z-index: 1; width: calc(100% - 70px); max-width: 350px; margin-top: -22px; {{paperClip}}">
@@ -232,7 +232,7 @@ body{margin:0}
 <div style="display: flex; justify-content: space-between; border-top: 1px dashed #c9bfb4; padding: 6px 0"><span>DELIVERY</span><span>{{rDelivery}}</span></div>
 <div style="display: flex; justify-content: space-between; border-top: 2px solid #1a1612; padding: 8px 0 0; font-weight: 700; font-size: 16px"><span>TOTAL</span><span>{{rTotal}}</span></div>
 <p style="margin: 8px 0 0">PAID BY {{rMethod}}</p>
-<div style="text-align: center; margin: 16px 0 6px"><span style="display: inline-block; padding: 4px 14px; border: 3px solid; font-weight: 700; letter-spacing: .08em; animation: stamp .6s 2.8s both; {{rStampStyle}}">{{rStatus}}</span></div>
+<div style="text-align: center; margin: 16px 0 6px"><span style="display: inline-block; padding: 4px 14px; border: 3px solid; font-weight: 700; letter-spacing: .08em; animation: ctStamp .6s 2.8s both; {{rStampStyle}}">{{rStatus}}</span></div>
 <div aria-hidden="true" style="height: 44px; margin: 14px 0 4px; background: repeating-linear-gradient(90deg, #1a1612 0 2px, transparent 2px 4px, #1a1612 4px 7px, transparent 7px 8px, #1a1612 8px 9px, transparent 9px 12px)"></div>
 <p style="margin: 0; text-align: center; font-size: 12px">{{rNo}}</p>
 <p style="margin: 12px 0 0; text-align: center">Thank you for shopping with Nae</p>
@@ -240,7 +240,7 @@ body{margin:0}
 </div>
 </div>
 <sc-if value="{{printed}}" hint-placeholder-val="{{ true }}">
-<div style="width: 100%; max-width: 420px; margin-top: 64px; display: flex; flex-direction: column; gap: 10px; animation: rise .5s both">
+<div style="width: 100%; max-width: 420px; margin-top: 64px; display: flex; flex-direction: column; gap: 10px; animation: ctRise .5s both">
 <p style="margin: 0 0 6px; text-align: center; color: #d8c4bf">{{rNext}}</p>
 <a href="{{rWa}}" style="min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid #5a3a3a; color: #f4e6e1; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>Send receipt to Nae on WhatsApp</a>
 <button onClick="{{copyReceipt}}" style="min-height: 52px; border: 1px solid #5a3a3a; background: none; display: flex; align-items: center; justify-content: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>{{copyLabel}}</button>
@@ -382,13 +382,14 @@ class Component extends DCLogic {
       ctaLabel: s.step === 'bag' ? 'Checkout' : s.method === 'card' ? 'Continue to card payment' : s.method === 'transfer' ? 'Submit transfer proof' : 'Send order on WhatsApp',
       backFromPay: () => { if (busy || doneP) return; this.setState({ step: 'delivery', face: 'front' }); },
       leftStyle: formP || dec ? '' : 'flex: 1 1 100%',
-      cardWrapStyle: doneP ? 'transform: scale(1.06)' : dec ? 'animation: shake .5s' : '',
+      cardWrapStyle: doneP ? 'transform: scale(1.06)' : dec ? 'animation: ctShake .5s' : '',
       cardTransform: 'rotateX(' + s.rx.toFixed(1) + 'deg) rotateY(' + (s.ry + flip).toFixed(1) + 'deg)',
       cardGlow: doneP ? 'box-shadow: 0 0 0 3px #1fb573, 0 0 70px 10px rgba(31,181,115,.45)' : dec ? 'box-shadow: 0 0 0 3px #e5484d, 0 0 60px 8px rgba(229,72,77,.4)' : '',
       onTilt: (e) => { if (!formP) return; const r = e.currentTarget.getBoundingClientRect(); this.setState({ ry: ((e.clientX - r.left) / r.width - 0.5) * 16, rx: -((e.clientY - r.top) / r.height - 0.5) * 12 }); },
       resetTilt: () => this.setState({ rx: 0, ry: 0 }),
       cardNum: shown, cardName: (s.holder || 'YOUR NAME').slice(0, 22), cardExp: s.exp ? s.exp.replace(/\s/g, '') : '••/••', cardCvc: s.cvc ? s.cvc.replace(/./g, (c, i) => i < s.cvc.length - 1 ? '•' : c) : '•••',
       brand: brand, last4: digits.slice(-4) || '4242',
+      summary: its.map((x) => ({ label: x.name, sub: [x.size ? 'Size ' + x.size : '', 'Qty ' + x.qty].filter(Boolean).join(' · '), total: this.naira(x.price * x.qty) })),
       payForm: formP || dec, payBusy: busy, payDone: doneP, payDeclined: dec,
       cHolder: s.holder, cNumber: s.number, cExp: s.exp, cCvc: s.cvc, cSave: s.save,
       onHolder: (e) => this.setState({ holder: e.target.value.toUpperCase().slice(0, 26) }),
@@ -403,7 +404,7 @@ class Component extends DCLogic {
       fillNo: () => this.setState({ number: '4000 0000 0000 0002', exp: '12 / 28', cvc: '123', holder: s.holder || 'A. NAE', cardErr: '' }),
       printerLabel: s.printed ? 'Printed' : 'Printing',
       paperClip: s.printed ? '' : 'overflow: hidden',
-      paperAnim: s.printed ? 'animation: tear .7s ease-out both, floaty 5s 0.7s ease-in-out infinite' : 'animation: print 2.8s steps(14, end) both',
+      paperAnim: s.printed ? 'animation: ctTear .7s ease-out both, ctFloaty 5s 0.7s ease-in-out infinite' : 'animation: ctPrint 2.8s steps(14, end) both',
       printed: s.printed,
       rNo: o ? o.no : '', rDate: o ? o.date : '', rName: o ? o.name : '', rPhone: o ? o.phone : '',
       rLines: o ? o.lines : [], rDelivery: o ? this.naira(o.delivery) : '', rTotal: o ? this.naira(o.total) : '',

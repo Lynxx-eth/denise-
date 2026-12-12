@@ -26,8 +26,26 @@ Black and rose-gold brand, with a different accent colour for each department.
 | `canvas.json` | Layout of the design canvas | |
 | `blob-map.json` | Maps each `/_blob/...` image link in the designs to its file in `photos/` or `vendor/` | |
 
-The `.dc.html` files use the Claude design-canvas format (`support.js`, `{{ }}` bindings, `<sc-if>` and `<sc-for>`).
-They run inside that canvas and are not plain web pages yet. Images are linked as `/_blob/<id>`; `design/blob-map.json` gives the local file for each one.
+The `.dc.html` files use the Claude design-canvas format (`{{ }}` bindings, `<sc-if>`, `<sc-for>`, `<dc-import>`).
+Images in them are linked as `/_blob/<id>`; `design/blob-map.json` gives the local file for each one.
+
+## The live site (Vercel)
+
+The root of the repo is a static website built from the design files:
+
+| File | URL |
+| --- | --- |
+| `index.html` | `/` |
+| `lingerie.html` | `/lingerie` |
+| `shoes.html` | `/shoes` |
+| `sneakers.html` | `/sneakers` |
+| `bags.html` | `/bags` |
+
+- `dc-runtime.js` renders each page with React (`vendor/react*.production.min.js`, React 18.3.1, MIT licence).
+- `build.py` regenerates the five HTML pages from `design/`. After changing a design file, run `python3 build.py` and commit the result.
+- `vercel.json` turns on clean URLs (`/lingerie` instead of `/lingerie.html`).
+
+There is no build step on Vercel: import the repo, keep the framework preset as **Other**, and deploy. Every push to `main` redeploys the site.
 
 ## Features in the designs
 
