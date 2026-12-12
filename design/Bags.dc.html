@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bags, Nae's Collection</title>
+<script src="./support.js"></script>
+<script src="/_blob/94182d08dd7cfe47ccabaa84cc795551"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Pinyon+Script&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0d0a07}
+a{color:#e2c896}a:hover{color:#f5e6c8}
+.nc *{box-sizing:border-box;min-width:0}.nc button{font:inherit;color:inherit;cursor:pointer}.nc :focus-visible{outline:2px solid #d4b483;outline-offset:3px}
+.navl{color:#d9ccb4;text-decoration:none;font-size:14px;padding:12px 4px;position:relative;display:inline-block;transition:color .3s,transform .3s cubic-bezier(.2,.8,.2,1)}.navl::after{content:'';position:absolute;left:50%;right:50%;bottom:6px;height:1px;background:currentColor;transition:left .35s cubic-bezier(.2,.8,.2,1),right .35s cubic-bezier(.2,.8,.2,1)}.navl:hover{color:#f5e6c8;transform:translateY(-2px)}.navl:hover::after{left:0;right:0}
+.bagbtn{border-radius:50%;transition:background .3s}.bagbtn:hover{background:rgba(255,255,255,.08)!important}.bagbtn:hover svg{animation:wig .55s ease}.bagbtn.bA{animation:bumpA .7s cubic-bezier(.3,1.6,.5,1)}.bagbtn.bB{animation:bumpB .7s cubic-bezier(.3,1.6,.5,1)}
+@keyframes wig{25%{transform:rotate(-14deg)}60%{transform:rotate(10deg)}85%{transform:rotate(-4deg)}}@keyframes bumpA{35%{transform:scale(1.45) rotate(-8deg)}}@keyframes bumpB{35%{transform:scale(1.45) rotate(-8deg)}}@keyframes toastin{from{transform:translateY(120%);opacity:0}to{transform:none;opacity:1}}
+.chip{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #5a4628;background:none;font-size:14px}
+.liq{overflow:hidden;position:relative;display:block;width:100%;border:0;padding:0;background:#1a140c}.liq:hover img{filter:url(#liquid);transform:scale(1.04)}.liq img{transition:transform .6s}
+.arrive{position:fixed;inset:0;z-index:70;pointer-events:none;background-image:radial-gradient(circle,var(--c) 45%,transparent 47%);background-size:28px 28px;animation:arrive 1.2s .1s cubic-bezier(.6,0,.3,1) forwards}@keyframes arrive{0%{clip-path:circle(150% at 50% 50%);background-size:30px 30px}100%{clip-path:circle(0% at 50% 50%);background-size:3px 3px}}
+.burst{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:radial-gradient(circle,var(--c) 42%,transparent 44%);background-size:12px 12px;animation:burst 1.2s ease forwards}@keyframes burst{0%{clip-path:circle(0% at 50% 50%);background-size:3px 3px}45%{clip-path:circle(80% at 50% 50%);background-size:12px 12px}100%{opacity:0;background-size:50px 50px}}
+.venom{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;text-decoration:none;color:#1f1608;font-weight:600;border:0;background:none}.venom .goo{position:absolute;inset:0;filter:url(#goo)}.venom .vb{position:absolute;inset:0;background:#d4b483;border-radius:30px}.venom .vt{position:relative}.venom .d{position:absolute;top:60%;width:18px;height:18px;border-radius:50%;background:#d4b483;animation:drip 2.6s cubic-bezier(.6,0,.8,.4) infinite}.venom .d2{animation-delay:1.2s;width:14px;height:14px}
+@keyframes drip{0%{transform:translateY(0) scale(1)}70%{transform:translateY(34px) scale(.8)}100%{transform:translateY(60px) scale(0)}}
+.acc{flex:1;position:relative;overflow:hidden;border:0;padding:0;min-height:380px;transition:flex .6s cubic-bezier(.2,.8,.2,1);display:flex;align-items:flex-end;text-align:left;background:#2a2013}.acc:hover,.acc:focus-visible{flex:2.8}.acc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.acc:hover img{transform:scale(1.06)}
+.stage{--a:0;--b:0;--c:0}.vdoor{transform:perspective(1800px) rotateY(calc(var(--b) * -104deg))}.vwheel{transform:rotate(calc(var(--a) * 300deg))}.vbolt{transform:translateX(calc(var(--a) * -26px))}
+.vbag{opacity:calc(.3 + var(--b) * .7);transform:translate(-50%,0) scale(calc(.82 + var(--b) * .22 - var(--c) * .08))}.vpanel{opacity:var(--c);transform:translateX(calc((1 - var(--c)) * 80px))}.vtitle{opacity:calc(1 - var(--b) * .6)}.vbg{transform:scale(calc(1.25 - var(--b) * .25));opacity:calc(.18 + var(--b) * .3)}
+@keyframes spin{from{transform:rotateX(-8deg) rotateY(0)}to{transform:rotateX(-8deg) rotateY(360deg)}}@keyframes marq{to{transform:translateX(-50%)}}@keyframes slidein{from{transform:translateX(100%)}to{transform:none}}
+.menubtn{display:none}.mlink{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-family:'Bodoni Moda',serif;font-size:30px;color:inherit;text-decoration:none;animation:mrise .45s both}
+@keyframes mdrop{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}@keyframes mrise{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.menubtn{display:grid}.filt{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.filt>*{flex:none}.spiral{transform:scale(.6);height:380px!important}.hdr{padding:8px 12px!important;gap:8px!important}.hdrlogo>span+span{display:none}}
+@media(max-width:760px){.navlinks{display:none!important}.accrow{flex-direction:column}.acc{min-height:140px}.fl{opacity:.3}.vpanel{left:16px!important;right:16px!important;width:auto!important;top:auto!important;bottom:90px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="nc" style="width: 100%; min-height: 100vh; background: transparent; color: #f3eadb; font-family: Jost, system-ui, sans-serif; font-size: 16px; line-height: 1.55; overflow-x: clip; position: relative">
+<canvas id="bg3d" aria-hidden="true" style="position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: .6"></canvas>
+
+<svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs>
+<filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"></feGaussianBlur><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9"></feColorMatrix></filter>
+<filter id="liquid"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.035" numOctaves="2" seed="4"><animate attributeName="baseFrequency" dur="5s" values="0.012 0.035;0.02 0.06;0.012 0.035" repeatCount="indefinite"></animate></feTurbulence><feDisplacementMap in="SourceGraphic" scale="24"></feDisplacementMap></filter>
+</defs></svg>
+<div class="arrive" aria-hidden="true" style="--c: #d4b483"></div>
+<sc-if value="{{showBurst}}" hint-placeholder-val="{{ false }}"><div class="burst" aria-hidden="true" style="--c: {{burstColor}}"></div></sc-if>
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(16,12,8,.9); backdrop-filter: blur(10px); border-bottom: 1px solid #2e2414">
+<div class="hdr" style="max-width: 1320px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; gap: 24px">
+<a class="hdrlogo" href="Main.dc.html" style="text-decoration: none; display: flex; align-items: baseline; gap: 8px; color: #f0bfa9"><span style="font-family: 'Bodoni Moda', serif; font-size: 26px; font-weight: 500">NAE'S</span><span style="font-family: 'Pinyon Script', cursive; font-size: 20px">collection</span></a>
+<nav class="navlinks" aria-label="Main" style="display: flex; gap: 22px; flex: 1; justify-content: center; flex-wrap: wrap">
+<a class="navl" href="Lingerie.dc.html">Lingerie</a><a class="navl" href="Shoes.dc.html">Shoes</a><a class="navl" href="Sneakers.dc.html">Sneakers</a><a class="navl" href="Bags.dc.html" style="color: #f5e6c8; border-bottom: 1px solid #d4b483">Bags</a><a class="navl" href="Main.dc.html#shop">Unisex</a><a class="navl" href="Main.dc.html#shop">Accessories</a><a class="navl" href="Main.dc.html#lookbook">Lookbook</a>
+</nav>
+<div style="display: flex; gap: 4px; margin-left: auto">
+<button aria-label="Search" style="background: none; border: 0; width: 44px; height: 44px; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></button>
+<button class="bagbtn {{bumpCls}}" onClick="{{openCart}}" aria-label="Bag" style="background: none; border: 0; width: 44px; height: 44px; display: grid; place-items: center; position: relative"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg><span style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 9px; background: #d4b483; color: #1f1608; font-size: 11px; line-height: 18px; text-align: center; font-weight: 600">{{cart}}</span></button>
+<button class="menubtn" onClick="{{toggleMenu}}" aria-label="Menu" aria-expanded="{{menuOpen}}" style="background: none; border: 0; width: 44px; height: 44px; place-items: center"><sc-if value="{{notMenu}}" hint-placeholder-val="{{ true }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></sc-if><sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></sc-if></button>
+</div>
+</div>
+</header>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><nav aria-label="Mobile" style="position: fixed; left: 0; right: 0; top: 60px; bottom: 0; z-index: 19; background: rgba(13,10,7,.97); padding: 12px 24px 40px; overflow-y: auto; animation: mdrop .35s both"><a class="mlink" href="Main.dc.html" onClick="{{closeMenu}}" style="animation-delay: 0.00s">Home</a><a class="mlink" href="Lingerie.dc.html" onClick="{{closeMenu}}" style="animation-delay: 0.05s">Lingerie</a><a class="mlink" href="Shoes.dc.html" onClick="{{closeMenu}}" style="animation-delay: 0.10s">Shoes</a><a class="mlink" href="Sneakers.dc.html" onClick="{{closeMenu}}" style="animation-delay: 0.15s">Sneakers</a><a class="mlink" href="Bags.dc.html" onClick="{{closeMenu}}" style="animation-delay: 0.20s">Bags</a><a class="mlink" href="Main.dc.html#shop" onClick="{{closeMenu}}" style="animation-delay: 0.25s">Unisex</a><a class="mlink" href="Main.dc.html#shop" onClick="{{closeMenu}}" style="animation-delay: 0.30s">Accessories</a><a class="mlink" href="Main.dc.html#lookbook" onClick="{{closeMenu}}" style="animation-delay: 0.35s">Lookbook</a><a class="mlink" href="Main.dc.html#track" onClick="{{closeMenu}}" style="animation-delay: 0.40s">Track an order</a></nav></sc-if>
+<!-- HERO -->
+<section onMouseMove="{{onMove}}" style="position: relative; overflow: hidden; min-height: 620px; background: radial-gradient(ellipse 60% 80% at 72% 45%, rgba(90,66,30,.75) 0%, rgba(30,22,12,.7) 60%, rgba(13,10,7,.55) 100%)">
+<img class="fl" src="/_blob/c343e556f7ba72a077e457198a9a5566" alt="Woven leather tote with gold chain" style="position: absolute; right: 7%; top: 60px; width: clamp(150px, 18vw, 260px); aspect-ratio: 3/4; object-fit: cover; border: 6px solid #f7efe0; box-shadow: 0 30px 60px rgba(0,0,0,.55); transform: {{pA}}">
+<img class="fl" src="/_blob/b52214c0bd82ef4932a8cbeecde8919d" alt="Red leather top-handle bag" style="position: absolute; right: 25%; top: 300px; width: clamp(130px, 15vw, 220px); aspect-ratio: 3/4; object-fit: cover; border: 5px solid #f7efe0; box-shadow: 0 30px 60px rgba(0,0,0,.55); transform: {{pB}}">
+<img class="fl" src="/_blob/490eeba523baca27a898444ef2474e71" alt="Tan saddle crossbody bag" style="position: absolute; right: 3%; top: 400px; width: clamp(120px, 14vw, 200px); aspect-ratio: 4/5; object-fit: cover; border: 5px solid #f7efe0; box-shadow: 0 30px 60px rgba(0,0,0,.55); transform: {{pC}}">
+<div style="position: relative; max-width: 1320px; margin: 0 auto; padding: 60px 24px 70px">
+<p style="margin: 0; font-size: 14px; color: #e2d2b2"><a href="Main.dc.html" style="color: #e2d2b2">Home</a> / Bags</p>
+<canvas id="bg-particles" role="img" aria-label="Bags" style="width: min(620px, 100%); height: clamp(130px, 19vw, 250px); display: block; margin-left: -10px"></canvas>
+<p style="margin: -18px 0 0 clamp(40px, 10vw, 150px); font-family: 'Pinyon Script', cursive; font-size: clamp(32px, 4.5vw, 58px); color: #e2c896; line-height: 1">the champagne room</p>
+<h1 style="margin: 28px 0 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.05; max-width: 560px">Carry it like it was made for you</h1>
+<p style="margin: 10px 0 0; max-width: 480px; color: #e2d6c0; font-size: 17px">Totes, crossbodies, satchels and top handles in real leather and gold-tone hardware. Scroll down: the vault unlocks as you go.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 26px">
+<a href="#vault" class="venom"><span class="goo" aria-hidden="true"><span class="vb"></span><span class="d" style="left: 26%"></span><span class="d d2" style="left: 66%"></span></span><span class="vt">Unlock the vault</span></a>
+<a href="#grid" style="min-height: 56px; display: inline-flex; align-items: center; padding: 0 24px; border: 1px solid #5a4628; border-radius: 30px; color: #f3eadb; text-decoration: none">Shop all bags</a>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="overflow: hidden; background: #d4b483; padding: 10px 0">
+<div style="display: flex; width: max-content; animation: marq 30s linear infinite; font: 14px ui-monospace, Menlo, monospace; color: #1f1608; white-space: pre"><span>{{strip}}</span><span>{{strip}}</span></div>
+</div>
+
+<!-- TRANSITION AS SCROLL: the vault -->
+<section id="vault" style="position: relative; height: 2600px">
+<div id="bg-stage" class="stage" style="position: sticky; top: 0; height: clamp(560px, 100vh, 860px); overflow: hidden; background: #0a0806">
+<img class="vbg" src="/_blob/3f9d441477c09439142199deae8203e8" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 40% 55% at 50% 55%, rgba(212,180,131,.22), rgba(10,8,6,.94) 72%)"></div>
+<img class="vbag" src="/_blob/c343e556f7ba72a077e457198a9a5566" alt="Vault piece, woven chain tote" style="position: absolute; left: 50%; bottom: 15%; height: min(58%, 500px); aspect-ratio: 4/5; object-fit: cover; border-radius: 6px; box-shadow: 0 0 0 1px rgba(212,180,131,.4), 0 40px 90px rgba(0,0,0,.7)">
+
+<div class="vpanel" style="position: absolute; right: 6%; top: 24%; width: min(360px, 40vw); padding: 24px; background: rgba(22,16,10,.88); border: 1px solid #5a4628; backdrop-filter: blur(8px); z-index: 3">
+<p style="margin: 0; font-size: 13px; color: #e2c896">Vault piece · unlocked</p>
+<p style="margin: 4px 0 0; font-family: 'Bodoni Moda', serif; font-size: 32px; line-height: 1.1">Woven chain tote</p>
+<p style="margin: 8px 0 0; color: #e2d6c0">Hand-woven tan leather squares with a heavy gold-tone chain. Fits a laptop, keeps its shape.</p>
+<p style="margin: 14px 0 0; font-size: 22px">₦58,000 <span style="font-size: 14px; color: #ffcf8a">· 3 left</span></p>
+<button onClick="{{qv0}}" class="venom" style="margin-top: 16px; width: 100%"><span class="goo" aria-hidden="true"><span class="vb"></span><span class="d" style="left: 30%"></span><span class="d d2" style="left: 70%"></span></span><span class="vt">Take it from the vault</span></button>
+</div>
+
+<div aria-hidden="true" style="position: absolute; inset: 0; margin: auto; width: min(640px, 88vw); height: min(640px, 88vw); border-radius: 50%; box-shadow: 0 0 0 18px #2a2117, 0 0 0 22px #4a3b26, 0 30px 80px rgba(0,0,0,.8); pointer-events: none; z-index: 1"></div>
+<div class="vdoor" aria-hidden="true" style="position: absolute; inset: 0; margin: auto; width: min(640px, 88vw); height: min(640px, 88vw); border-radius: 50%; transform-origin: 0% 50%; z-index: 2; background: radial-gradient(circle at 38% 32%, #f3dcae 0%, #c9a467 30%, #8a6a3a 62%, #4a3a20 100%); box-shadow: inset 0 0 0 14px rgba(0,0,0,.25), inset 0 0 60px rgba(0,0,0,.5)">
+<span style="position: absolute; inset: 12%; border-radius: 50%; border: 3px solid rgba(40,28,12,.5); box-shadow: inset 0 0 0 10px rgba(255,240,210,.12)"></span>
+<span style="position: absolute; inset: 26%; border-radius: 50%; border: 2px dashed rgba(40,28,12,.45)"></span>
+<span class="vbolt" style="position: absolute; left: -4%; top: 47%; width: 12%; height: 6%; border-radius: 6px; background: linear-gradient(180deg, #f1d9a6, #8a6a3a)"></span>
+<span class="vbolt" style="position: absolute; left: -4%; top: 22%; width: 12%; height: 6%; border-radius: 6px; background: linear-gradient(180deg, #f1d9a6, #8a6a3a)"></span>
+<span class="vbolt" style="position: absolute; left: -4%; top: 72%; width: 12%; height: 6%; border-radius: 6px; background: linear-gradient(180deg, #f1d9a6, #8a6a3a)"></span>
+<span class="vwheel" style="position: absolute; inset: 34%; border-radius: 50%">
+<span style="position: absolute; left: -38%; right: -38%; top: 46%; height: 8%; border-radius: 6px; background: linear-gradient(180deg, #fbe9c4, #9a7a44)"></span>
+<span style="position: absolute; left: -38%; right: -38%; top: 46%; height: 8%; border-radius: 6px; background: linear-gradient(180deg, #fbe9c4, #9a7a44); transform: rotate(60deg)"></span>
+<span style="position: absolute; left: -38%; right: -38%; top: 46%; height: 8%; border-radius: 6px; background: linear-gradient(180deg, #fbe9c4, #9a7a44); transform: rotate(120deg)"></span>
+<span style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff3d6, #b48a4a 60%, #5a4422)"></span>
+</span>
+<span style="position: absolute; left: 50%; bottom: 8%; transform: translateX(-50%); font-family: 'Bodoni Moda', serif; font-size: clamp(14px, 2vw, 22px); color: #3a2a12; letter-spacing: .2em">NAE'S</span>
+</div>
+
+<p class="vtitle" style="position: absolute; left: 4%; top: 5%; margin: 0; font-family: 'Bodoni Moda', serif; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.1; color: #fff; max-width: 440px; z-index: 4">THE VAULT, ONE DOOR LEFT UNLOCKED.</p>
+<div style="position: absolute; left: 4%; right: 4%; bottom: 74px; display: flex; justify-content: space-between; font-size: 15px; color: #d9ccb4; z-index: 4">
+<span>{{cA}}</span><span>{{cB}}</span><span>{{cC}}</span><span>{{cD}}</span>
+</div>
+<div style="position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; gap: 4px; padding: 5px; border-radius: 26px; background: rgba(22,16,10,.88); border: 1px solid #5a4628; z-index: 4; font-size: 13px; white-space: nowrap">
+<sc-for list="{{phases}}" as="ph" hint-placeholder-count="4"><span style="padding: 7px 14px; border-radius: 20px; transition: background .4s, color .4s; {{ph.style}}">{{ph.label}}</span></sc-for>
+</div>
+</div>
+</section>
+
+<!-- STYLES: image accordion -->
+<section style="padding: 90px 24px 40px">
+<div style="max-width: 1320px; margin: 0 auto">
+<h2 style="margin: 0 0 6px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(30px, 4vw, 46px); line-height: 1.05">Choose your carry</h2>
+<p style="margin: 0 0 22px; color: #c9b89c">Tap a style to filter the shelf.</p>
+<div class="accrow" style="display: flex; gap: 6px">
+<button class="acc" onClick="{{stTote}}"><img src="/_blob/c343e556f7ba72a077e457198a9a5566" alt=""><span style="position: relative; width: 100%; padding: 20px; background: linear-gradient(transparent, rgba(30,18,6,.92))"><span style="display: block; font-family: 'Bodoni Moda', serif; font-size: 28px; color: #fff">Totes</span><span style="font-size: 13px; color: #f0e2c4">Room for everything</span></span></button>
+<button class="acc" onClick="{{stCross}}"><img src="/_blob/490eeba523baca27a898444ef2474e71" alt=""><span style="position: relative; width: 100%; padding: 20px; background: linear-gradient(transparent, rgba(60,30,12,.9))"><span style="display: block; font-family: 'Bodoni Moda', serif; font-size: 28px; color: #fff">Crossbody</span><span style="font-size: 13px; color: #f0e2c4">Hands free</span></span></button>
+<button class="acc" onClick="{{stTop}}"><img src="/_blob/b52214c0bd82ef4932a8cbeecde8919d" alt=""><span style="position: relative; width: 100%; padding: 20px; background: linear-gradient(transparent, rgba(80,10,20,.88))"><span style="display: block; font-family: 'Bodoni Moda', serif; font-size: 28px; color: #fff">Top handle</span><span style="font-size: 13px; color: #ffd9de">Structured and polished</span></span></button>
+<button class="acc" onClick="{{stAll}}"><img src="/_blob/402e7abd225ef029bc868ffa1ea31579" alt=""><span style="position: relative; width: 100%; padding: 20px; background: linear-gradient(transparent, rgba(40,30,18,.88))"><span style="display: block; font-family: 'Bodoni Moda', serif; font-size: 28px; color: #fff">Everyday</span><span style="font-size: 13px; color: #f0e2c4">See them all</span></span></button>
+</div>
+</div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section style="padding: 50px 24px 80px">
+<div style="max-width: 1320px; margin: 0 auto">
+<h2 style="margin: 0 0 6px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(30px, 4vw, 46px); line-height: 1.05">Desk by day, dinner by night</h2>
+<p style="margin: 0 0 22px; color: #c9b89c">Drag the line to swap the work tote for the evening piece.</p>
+<div style="position: relative; height: clamp(320px, 40vw, 500px); overflow: hidden; user-select: none">
+<img src="/_blob/1e58638091ee7989f7c8571dcd5920c4" alt="Metallic evening bag with a rose gold watch" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span style="position: absolute; right: 20px; bottom: 20px; background: rgba(13,10,7,.78); padding: 6px 14px; font-size: 14px">Night</span>
+<div style="position: absolute; inset: 0; clip-path: inset(0 {{clip}} 0 0)"><img src="/_blob/36645cada15b49d048882ec2debff459" alt="Tan leather tote hanging on a door" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 20px; bottom: 20px; background: rgba(247,239,224,.92); color: #1f1608; padding: 6px 14px; font-size: 14px">Day</span></div>
+<div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: {{handle}}; width: 2px; background: #f7efe0; transform: translateX(-1px)"><span style="position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: #f7efe0; color: #1f1608; display: grid; place-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6M15 6l6 6-6 6"></path></svg></span></div>
+<label for="bg-slide" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Compare day and night bags</label>
+<input id="bg-slide" type="range" min="0" max="100" value="{{slide}}" onChange="{{onSlide}}" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0">
+</div>
+</div>
+</section>
+
+<!-- FILTERS -->
+<section style="position: sticky; top: 60px; z-index: 10; background: rgba(13,10,7,.94); backdrop-filter: blur(8px); border-block: 1px solid #2a2014">
+<div class="filt" style="max-width: 1320px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<sc-for list="{{styles}}" as="c" hint-placeholder-count="5"><button class="chip" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="{{c.style}}">{{c.label}}</button></sc-for>
+<span style="width: 1px; height: 28px; background: #3a2e1c; margin: 0 4px"></span>
+<button class="chip" onClick="{{toggleStock}}" aria-pressed="{{inStock}}" style="{{stockStyle}}">In stock only</button>
+<label for="bg-sort" style="margin-left: auto; font-size: 14px; color: #c9b89c">Sort</label>
+<select id="bg-sort" value="{{sort}}" onChange="{{onSort}}" style="min-height: 44px; padding: 0 12px; font: 16px Jost, sans-serif; background: #17120b; color: #f3eadb; border: 1px solid #5a4628; border-radius: 22px"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+</div>
+</section>
+
+<!-- GRID -->
+<section id="grid" style="padding: 40px 24px 90px">
+<div style="max-width: 1320px; margin: 0 auto">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 28px 22px">
+<article style="order: {{o0}}; display: {{d0}}"><button class="liq" onClick="{{qv0}}" aria-label="Quick view Woven chain tote"><img src="/_blob/c343e556f7ba72a077e457198a9a5566" alt="" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover"></button><div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 12px"><span style="font-weight: 500">Woven chain tote</span><span>₦58,000</span></div><p style="margin: 2px 0 10px; font-size: 13px; color: #c9b89c">3 available · Tan</p><button onClick="{{qv0}}" style="width: 100%; min-height: 44px; background: #d4b483; border: 0; color: #1f1608; font-weight: 600">View bag</button></article>
+<article style="order: {{o1}}; display: {{d1}}"><button class="liq" onClick="{{qv1}}" aria-label="Quick view Black structured tote"><img src="/_blob/47f4a65e2e9834f40ef41cb17907e745" alt="" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover"></button><div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 12px"><span style="font-weight: 500">Black structured tote</span><span>₦52,000</span></div><p style="margin: 2px 0 10px; font-size: 13px; color: #c9b89c">5 available · Black</p><button onClick="{{qv1}}" style="width: 100%; min-height: 44px; background: #d4b483; border: 0; color: #1f1608; font-weight: 600">View bag</button></article>
+<article style="order: {{o2}}; display: {{d2}}"><button class="liq" onClick="{{qv2}}" aria-label="Quick view Tan saddle crossbody"><img src="/_blob/490eeba523baca27a898444ef2474e71" alt="" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover"></button><div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 12px"><span style="font-weight: 500">Tan saddle crossbody</span><span>₦39,500</span></div><p style="margin: 2px 0 10px; font-size: 13px; color: #ffcf8a">Only 2 left · Tan</p><button onClick="{{qv2}}" style="width: 100%; min-height: 44px; background: #d4b483; border: 0; color: #1f1608; font-weight: 600">View bag</button></article>
+<article style="order: {{o3}}; display: {{d3}}"><button class="liq" onClick="{{qv3}}" aria-label="Quick view Grey buckle satchel"><img src="/_blob/a9e00ad4feb3c270cf18a04a1587a4dc" alt="" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover"></button><div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 12px"><span style="font-weight: 500">Grey buckle satchel</span><span>₦44,000</span></div><p style="margin: 2px 0 10px; font-size: 13px; color: #c9b89c">6 available · Grey</p><button onClick="{{qv3}}" style="width: 100%; min-height: 44px; background: #d4b483; border: 0; color: #1f1608; font-weight: 600">View bag</button></article>
+<article style="order: {{o4}}; display: {{d4}}"><button class="liq" onClick="{{qv4}}" aria-label="Quick view Red top-handle bag"><img src="/_blob/b52214c0bd82ef4932a8cbeecde8919d" alt="" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover"></button><div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 12px"><span style="font-weight: 500">Red top-handle bag</span><span>₦61,000</span></div><p style="margin: 2px 0 10px; font-size: 13px; color: #ffcf8a">Only 1 left · Red</p><button onClick="{{qv4}}" style="width: 100%; min-height: 44px; background: #d4b483; border: 0; color: #1f1608; font-weight: 600">View bag</button></article>
+<article aria-label="Woven top-handle bag, sold out" style="order: {{o5}}; display: {{d5}}"><div style="position: relative; overflow: hidden"><img src="/_blob/ab68930c90416cdb70c6146de2ffe07a" alt="" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; filter: blur(7px) grayscale(.4); transform: scale(1.08)"><span style="position: absolute; inset: 0; display: grid; place-items: center; background: rgba(13,10,7,.35)"><span style="font-family: 'Bodoni Moda', serif; font-size: 28px; color: #f3eadb; border: 1px solid #f3eadb; padding: 6px 18px">Sold out</span></span></div><div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; color: #8f8068"><span style="font-weight: 500">Woven top-handle bag</span><span>₦47,500</span></div><p style="margin: 2px 0 10px; font-size: 13px; color: #8f8068">0 available</p><button onClick="{{notify}}" style="width: 100%; min-height: 44px; background: #221a10; border: 0; color: #c9b89c">{{notifyLabel}}</button></article>
+</div>
+<sc-if value="{{empty}}" hint-placeholder-val="{{ false }}"><div style="border: 1px dashed #5a4628; padding: 50px; text-align: center; color: #8f8068">Nothing matches these filters right now. <button onClick="{{reset}}" style="background: none; border: 0; color: #e2c896; text-decoration: underline; min-height: 44px">Clear filters</button></div></sc-if>
+<p style="margin: 26px 0 0; font-size: 12px; color: #8f8068">Sample products, prices and stock. Photos are free stock from Unsplash.</p>
+</div>
+</section>
+
+<!-- EXPLODED VIEW -->
+<section id="bg-explode" style="background: #efe3cc; color: #2a1a0a; padding: 90px 24px">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 320px">
+<p style="margin: 0; font-family: 'Pinyon Script', cursive; font-size: 34px; color: #8a5a1a">Inside the bag</p>
+<h2 style="margin: 0 0 12px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(32px, 4vw, 48px); line-height: 1.05">See how it's made</h2>
+<p style="margin: 0 0 22px; max-width: 420px; color: #4a3518">Scroll here and the bag comes apart: top handle, chain strap, flap, satin lining and the gold-tone clasp.</p>
+<button onClick="{{toggleEx}}" style="min-height: 48px; padding: 0 24px; background: #2a1a0a; color: #f7efe0; border: 0; border-radius: 24px">{{exLabel}}</button>
+</div>
+<div style="flex: 1 1 420px; position: relative">
+<svg viewBox="0 0 460 380" role="img" aria-label="Bag shown in separate parts" style="width: 100%; overflow: visible">
+<g style="transition: transform .9s cubic-bezier(.2,.8,.2,1); transform: {{exHandle}}"><path d="M170 120c0-60 120-60 120 0" fill="none" stroke="#2a1a0a" stroke-width="12" stroke-linecap="round"></path></g>
+<g style="transition: transform .9s cubic-bezier(.2,.8,.2,1); transform: {{exStrap}}"><path d="M90 140c-40 60-40 140 0 200" fill="none" stroke="#b48a4a" stroke-width="6" stroke-dasharray="10 6"></path></g>
+<g style="transition: transform .9s cubic-bezier(.2,.8,.2,1); transform: {{exLining}}"><rect x="128" y="132" width="204" height="150" rx="12" fill="#a8212f"></rect></g>
+<g><rect x="120" y="128" width="220" height="180" rx="16" fill="#8a5a2a"></rect><path d="M120 300h220" stroke="#5a3a1a" stroke-width="3"></path></g>
+<g style="transition: transform .9s cubic-bezier(.2,.8,.2,1); transform: {{exFlap}}"><path d="M120 144c0-10 8-16 16-16h188c8 0 16 6 16 16v56c-40 20-180 20-220 0Z" fill="#6a4220"></path></g>
+<g style="transition: transform .9s cubic-bezier(.2,.8,.2,1); transform: {{exClasp}}"><rect x="216" y="196" width="28" height="22" rx="4" fill="#f0c98a" stroke="#2a1a0a" stroke-width="2"></rect></g>
+</svg>
+<sc-if value="{{exploded}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; pointer-events: none; font-size: 13px; font-weight: 600">
+<span style="position: absolute; left: 52%; top: 0">Top handle</span><span style="position: absolute; left: 0; top: 46%">Chain strap</span><span style="position: absolute; right: 0; top: 22%">Satin lining</span><span style="position: absolute; left: 60%; top: 66%">Gold-tone clasp</span><span style="position: absolute; left: 30%; top: 84%">Leather body</span>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+
+<!-- SPIRAL -->
+<section style="padding: 80px 24px 110px; background: radial-gradient(ellipse at 50% 60%, rgba(46,34,18,.8), rgba(13,10,7,.4) 70%); overflow: hidden">
+<div style="max-width: 1320px; margin: 0 auto; text-align: center">
+<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(30px, 4vw, 46px); line-height: 1.05">The shelf, turning</h2>
+<p style="margin: 8px 0 0; color: #c9b89c">Every bag on the shelf this week.</p>
+<div class="spiral" style="perspective: 1100px; height: 480px; margin-top: 30px; display: grid; place-items: center">
+<div style="position: relative; width: 160px; height: 215px; transform-style: preserve-3d; animation: spin 30s linear infinite">
+<img src="/_blob/c343e556f7ba72a077e457198a9a5566" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(0deg) translateZ(280px) translateY(-84px)">
+<img src="/_blob/47f4a65e2e9834f40ef41cb17907e745" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(45deg) translateZ(280px) translateY(-60px)">
+<img src="/_blob/490eeba523baca27a898444ef2474e71" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(90deg) translateZ(280px) translateY(-36px)">
+<img src="/_blob/a9e00ad4feb3c270cf18a04a1587a4dc" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(135deg) translateZ(280px) translateY(-12px)">
+<img src="/_blob/b52214c0bd82ef4932a8cbeecde8919d" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(180deg) translateZ(280px) translateY(12px)">
+<img src="/_blob/ab68930c90416cdb70c6146de2ffe07a" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(225deg) translateZ(280px) translateY(36px)">
+<img src="/_blob/402e7abd225ef029bc868ffa1ea31579" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(270deg) translateZ(280px) translateY(60px)">
+<img src="/_blob/1e58638091ee7989f7c8571dcd5920c4" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 4px solid #f7efe0; transform: rotateY(315deg) translateZ(280px) translateY(84px)">
+</div>
+</div>
+</div>
+</section>
+
+<footer style="padding: 40px 24px; border-top: 1px solid #2a2014">
+<div style="max-width: 1320px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #8f8068">
+<span>© 2026 Nae's Collection</span><span><a href="Main.dc.html">Back to the boutique</a> · <a href="Sneakers.dc.html">Sneakers</a> · WhatsApp: [YOUR NUMBER]</span>
+</div>
+</footer>
+
+<!-- QUICK VIEW -->
+<sc-if value="{{qvOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 40; display: flex; justify-content: flex-end">
+<button onClick="{{closeQv}}" aria-label="Close" style="position: absolute; inset: 0; background: rgba(0,0,0,.6); border: 0"></button>
+<div role="dialog" aria-label="{{qName}}" style="position: relative; width: min(460px, 100%); height: 100%; overflow-y: auto; background: #120e09; border-left: 1px solid #2e2414; padding: 22px; animation: slidein .45s cubic-bezier(.2,.8,.2,1)">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px"><span style="font-size: 13px; color: #c9b89c">Bags</span><button onClick="{{closeQv}}" aria-label="Close" style="width: 44px; height: 44px; background: none; border: 0; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div>
+<img src="/_blob/c343e556f7ba72a077e457198a9a5566" alt="Woven chain tote" style="display: {{qi0}}; width: 100%; aspect-ratio: 4/5; object-fit: cover">
+<img src="/_blob/47f4a65e2e9834f40ef41cb17907e745" alt="Black structured tote" style="display: {{qi1}}; width: 100%; aspect-ratio: 4/5; object-fit: cover">
+<img src="/_blob/490eeba523baca27a898444ef2474e71" alt="Tan saddle crossbody" style="display: {{qi2}}; width: 100%; aspect-ratio: 4/5; object-fit: cover">
+<img src="/_blob/a9e00ad4feb3c270cf18a04a1587a4dc" alt="Grey buckle satchel" style="display: {{qi3}}; width: 100%; aspect-ratio: 4/5; object-fit: cover">
+<img src="/_blob/b52214c0bd82ef4932a8cbeecde8919d" alt="Red top-handle bag" style="display: {{qi4}}; width: 100%; aspect-ratio: 4/5; object-fit: cover">
+<h2 style="margin: 18px 0 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: 32px; line-height: 1.1">{{qName}}</h2>
+<p style="margin: 4px 0 0; font-size: 20px; color: #e2c896">{{qPrice}}</p>
+<p style="margin: 2px 0 12px; font-size: 13px; color: #c9b89c">{{qStock}}</p>
+<p style="margin: 0 0 16px; color: #e2d6c0">{{qDesc}}</p>
+<p style="margin: 0 0 8px; font-size: 14px; font-weight: 500">Quantity</p>
+<div style="display: flex; align-items: center; gap: 4px">
+<button onClick="{{dec}}" aria-label="Fewer" style="width: 44px; height: 44px; border: 1px solid #5a4628; background: none; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+<span style="width: 52px; text-align: center; font-size: 18px">{{qty}}</span>
+<button onClick="{{inc}}" aria-label="More" style="width: 44px; height: 44px; border: 1px solid #5a4628; background: none; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"></path></svg></button>
+<span style="margin-left: 10px; font-size: 13px; color: #8f8068">Max {{qMax}}, the number in stock</span>
+</div>
+<button onClick="{{addQv}}" style="width: 100%; margin-top: 22px; min-height: 54px; background: #d4b483; border: 0; color: #1f1608; font-weight: 600">Add to bag</button>
+<a href="{{waLink}}" style="margin-top: 10px; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid #5a4628; color: #f3eadb; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>Order on WhatsApp instead</a>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{showToast}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: fixed; right: 18px; bottom: 18px; z-index: 75; width: min(340px, calc(100% - 36px)); display: flex; gap: 12px; align-items: center; padding: 12px; background: #17120b; border: 1px solid #5a4628; box-shadow: 0 20px 50px rgba(0,0,0,.5); animation: toastin .5s cubic-bezier(.2,.9,.3,1.2) both">
+<img src="{{toastImg}}" alt="" style="width: 54px; height: 66px; object-fit: cover; flex: none; background: #2a2013">
+<span style="flex: 1"><span style="display: flex; align-items: center; gap: 6px; font-size: 13px; color: #8ff0bd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Added to bag</span><span style="display: block; font-weight: 500">{{toastName}}</span></span>
+<button onClick="{{viewBag}}" style="min-height: 44px; padding: 0 14px; border: 1px solid #5a4628; background: none; font-size: 14px">View bag</button>
+</div>
+</sc-if>
+<dc-import name="Cart" open="{{cartOpen}}" items="{{cartItems}}" accent="#d4b483" on-close="{{closeCart}}" on-change="{{setCart}}" hint-size="0px,0px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6800}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { mx: 0, my: 0, slide: 50, style: 'all', inStock: false, sort: 'featured', qv: -1, qty: 1, exploded: false, notify: false, burst: null, phase: 0, prog: 0, menuOpen: false, cartOpen: false, cartItems: this.cartLoad() };
+    this.items = [
+      { img: '/_blob/c343e556f7ba72a077e457198a9a5566', name: 'Woven chain tote', price: 58000, stock: 3, style: 'tote', desc: 'Hand-woven tan leather squares with a heavy gold-tone chain. Fits a laptop.' },
+      { img: '/_blob/47f4a65e2e9834f40ef41cb17907e745', name: 'Black structured tote', price: 52000, stock: 5, style: 'tote', desc: 'Firm black leather that keeps its shape, with a detachable shoulder strap.' },
+      { img: '/_blob/490eeba523baca27a898444ef2474e71', name: 'Tan saddle crossbody', price: 39500, stock: 2, style: 'cross', desc: 'A curved saddle flap and an adjustable strap. Phone, keys, lipstick.' },
+      { img: '/_blob/a9e00ad4feb3c270cf18a04a1587a4dc', name: 'Grey buckle satchel', price: 44000, stock: 6, style: 'top', desc: 'Twin gold-tone buckles and a top handle. Smart for work.' },
+      { img: '/_blob/b52214c0bd82ef4932a8cbeecde8919d', name: 'Red top-handle bag', price: 61000, stock: 1, style: 'top', desc: 'Glossy red leather with a polished clasp. The bag people ask about.' },
+      { img: '/_blob/ab68930c90416cdb70c6146de2ffe07a', name: 'Woven top-handle bag', price: 47500, stock: 0, style: 'top', desc: '' }
+    ];
+  }
+  cartLoad() { try { const v = JSON.parse(localStorage.getItem('nae-cart') || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  cartSave(c) { this.setState({ cartItems: c }); try { localStorage.setItem('nae-cart', JSON.stringify(c)); } catch (e) {} }
+  cartAddMany(list) {
+    const c = this.state.cartItems.slice();
+    list.forEach((it) => { const i = c.findIndex((x) => x.id === it.id && x.size === it.size); if (i >= 0) c[i] = Object.assign({}, c[i], { qty: Math.min(it.max || 99, c[i].qty + it.qty) }); else c.push(it); });
+    this.cartSave(c); const last = list[list.length - 1]; clearTimeout(this.tt); this.setState({ bump: !this.state.bump, toast: { name: last.name, img: last.img || '' } }); this.tt = setTimeout(() => this.setState({ toast: null }), 3200);
+  }
+  cartVals() {
+    const s = this.state;
+    return { cart: s.cartItems.reduce((a, x) => a + x.qty, 0), cartOpen: s.cartOpen, cartItems: s.cartItems,
+      openCart: () => this.setState({ cartOpen: true, toast: null }), menuOpen: !!this.state.menuOpen, notMenu: !this.state.menuOpen, toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }), closeMenu: () => this.setState({ menuOpen: false }), closeCart: () => this.setState({ cartOpen: false }), setCart: (c) => this.cartSave(c),
+      bumpCls: s.bump === undefined ? '' : (s.bump ? 'bA' : 'bB'), showToast: !!s.toast, toastName: s.toast ? s.toast.name : '', toastImg: s.toast ? s.toast.img : '', viewBag: () => this.setState({ cartOpen: true, toast: null }) };
+  }
+  init3D() {
+    const T = window.THREE, cv = document.getElementById('bg3d');
+    if (!T || !cv || this.bgRd) return;
+    const mobile = window.innerWidth < 760;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let rd;
+    try { rd = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: !mobile, powerPreference: 'low-power' }); } catch (e) { return; }
+    this.bgRd = rd;
+    rd.setPixelRatio(Math.min(mobile ? 1.25 : 1.75, window.devicePixelRatio || 1));
+    rd.outputEncoding = T.sRGBEncoding;
+    const scene = new T.Scene(), cam = new T.PerspectiveCamera(42, 1, 0.1, 100);
+    cam.position.set(0, 0, 16);
+    scene.add(new T.AmbientLight(0xffffff, 0.5));
+    const key = new T.DirectionalLight(0xffffff, 1.2); key.position.set(6, 9, 10); scene.add(key);
+    const rim = new T.PointLight(0xffd28a, 2.2, 60); rim.position.set(-10, -6, 8); scene.add(rim);
+    const objs = [], R = (a, b) => a + Math.random() * (b - a);
+    const n = (k) => Math.max(2, Math.round(k * (mobile ? 0.5 : 1)));
+    const spread = mobile ? 5 : 11;
+    const add = (mesh, sc) => { mesh.scale.setScalar(sc); const z = R(-8, 2); mesh.position.set(R(-spread, spread), R(-9, 9), z); mesh.rotation.set(R(0, 6), R(0, 6), R(0, 6)); scene.add(mesh); objs.push({ m: mesh, sx: R(-0.005, 0.005), sy: R(0.002, 0.007), bob: R(0.3, 0.8), ph: R(0, 6), y0: mesh.position.y, depth: (z + 9) / 11 }); return mesh; };
+    const gold = new T.MeshStandardMaterial({ color: 0xd9b26f, metalness: 1, roughness: 0.22 });
+    const tan = new T.MeshStandardMaterial({ color: 0xa8662f, roughness: 0.5, metalness: 0.05 });
+    const noir = new T.MeshStandardMaterial({ color: 0x1b140f, roughness: 0.45, metalness: 0.1 });
+    const wine = new T.MeshStandardMaterial({ color: 0x8a1736, roughness: 0.4, metalness: 0.1 });
+    const bs = new T.Shape();
+    bs.moveTo(-1.6, -1.1); bs.lineTo(1.6, -1.1); bs.quadraticCurveTo(1.8, -1.1, 1.75, -0.9); bs.lineTo(1.3, 0.9); bs.quadraticCurveTo(1.25, 1.05, 1.05, 1.05); bs.lineTo(-1.05, 1.05); bs.quadraticCurveTo(-1.25, 1.05, -1.3, 0.9); bs.lineTo(-1.75, -0.9); bs.quadraticCurveTo(-1.8, -1.1, -1.6, -1.1);
+    const bodyG = new T.ExtrudeGeometry(bs, { depth: 0.9, bevelEnabled: true, bevelThickness: 0.14, bevelSize: 0.12, bevelSegments: 4, curveSegments: 12 }); bodyG.translate(0, 0, -0.45);
+    const handleG = new T.TorusGeometry(0.85, 0.08, 12, 40, Math.PI); handleG.translate(0, 1.05, 0);
+    const claspG = new T.BoxGeometry(0.4, 0.3, 0.12); claspG.translate(0, 0.35, 0.62);
+    const leathers = [tan, noir, wine, tan, noir];
+    for (let i = 0; i < n(7); i++) { const grp = new T.Group(); grp.add(new T.Mesh(bodyG, leathers[i % 5])); grp.add(new T.Mesh(handleG, gold)); grp.add(new T.Mesh(claspG, gold)); add(grp, R(0.45, 0.8)); }
+    const linkG = new T.TorusGeometry(0.32, 0.07, 10, 28);
+    for (let i = 0; i < n(4); i++) { const grp = new T.Group(); for (let k = 0; k < 7; k++) { const l = new T.Mesh(linkG, gold); l.position.x = k * 0.5 - 1.5; l.rotation.x = k % 2 ? Math.PI / 2 : 0; l.scale.set(1.3, 1, 1); grp.add(l); } add(grp, R(0.5, 0.9)); }
+    const ringG = new T.TorusGeometry(0.5, 0.1, 12, 40);
+    for (let i = 0; i < n(6); i++) add(new T.Mesh(ringG, gold), R(0.3, 0.6));
+    const resize = () => { const w = window.innerWidth, h = window.innerHeight; rd.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    resize();
+    const m = { x: 0, y: 0 };
+    this.bgMove = (e) => { m.x = e.clientX / window.innerWidth - 0.5; m.y = e.clientY / window.innerHeight - 0.5; };
+    this.bgResize = resize;
+    window.addEventListener('pointermove', this.bgMove, { passive: true });
+    window.addEventListener('resize', resize);
+    const wrap = (v) => ((v + 9) % 18 + 18) % 18 - 9;
+    const t0 = performance.now();
+    const frame = () => {
+      const t = (performance.now() - t0) / 1000;
+      const sc = (window.scrollY || document.documentElement.scrollTop || 0) * 0.004;
+      for (const o of objs) {
+        o.m.rotation.x += o.sx; o.m.rotation.y += o.sy;
+        o.m.position.y = wrap(o.y0 + Math.sin(t * o.bob + o.ph) * 0.6 + sc * (0.4 + o.depth));
+      }
+      cam.position.x += (m.x * 2.4 - cam.position.x) * 0.04;
+      cam.position.y += (-m.y * 1.8 - cam.position.y) * 0.04;
+      cam.lookAt(0, 0, 0);
+      rd.render(scene, cam);
+      if (!reduce) this.bgRaf = requestAnimationFrame(frame);
+    };
+    frame();
+  }
+  start3D() {
+    if (window.THREE) { this.init3D(); return; }
+    this.bgTry = setInterval(() => { if (window.THREE) { clearInterval(this.bgTry); this.init3D(); } }, 200);
+    this.bgStop = setTimeout(() => clearInterval(this.bgTry), 10000);
+  }
+  stop3D() {
+    clearInterval(this.bgTry); clearTimeout(this.bgStop);
+    if (this.bgRaf) cancelAnimationFrame(this.bgRaf);
+    if (this.bgMove) window.removeEventListener('pointermove', this.bgMove);
+    if (this.bgResize) window.removeEventListener('resize', this.bgResize);
+    if (this.bgRd) this.bgRd.dispose();
+  }
+  componentDidMount() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.reduce = reduce;
+    const start = () => this.initParticles(reduce);
+    if (document.fonts && document.fonts.load) document.fonts.load('italic 500 120px "Bodoni Moda"').then(start, start); else start();
+    if ('IntersectionObserver' in window) {
+      const ex = document.getElementById('bg-explode');
+      this.exIO = new IntersectionObserver((es) => { es.forEach((en) => { if (en.intersectionRatio > 0.5) this.setState({ exploded: true }); }); }, { threshold: [0, 0.5] });
+      if (ex) this.exIO.observe(ex);
+    }
+    this.onScroll = () => { if (this.sraf) return; this.sraf = requestAnimationFrame(() => { this.sraf = 0; this.updateStage(); }); };
+    document.addEventListener('scroll', this.onScroll, { capture: true, passive: true });
+    window.addEventListener('resize', this.onScroll);
+    this.updateStage();
+    this.start3D();
+  }
+  componentWillUnmount() {
+    clearTimeout(this.bt); clearTimeout(this.tt);
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (this.sraf) cancelAnimationFrame(this.sraf);
+    if (this.partRO) this.partRO.disconnect();
+    if (this.exIO) this.exIO.disconnect();
+    document.removeEventListener('scroll', this.onScroll, { capture: true });
+    window.removeEventListener('resize', this.onScroll);
+    this.stop3D();
+  }
+  updateStage() {
+    const sec = document.getElementById('vault'), st = document.getElementById('bg-stage');
+    if (!sec || !st) return;
+    const r = sec.getBoundingClientRect(), vh = st.offsetHeight || 800;
+    const cl = (v) => Math.max(0, Math.min(1, v));
+    const p = this.reduce ? 1 : cl(-r.top / Math.max(1, r.height - vh));
+    const a = cl((p - 0.04) / 0.3), b = cl((p - 0.3) / 0.32), c = cl((p - 0.64) / 0.26);
+    st.style.setProperty('--a', a.toFixed(3)); st.style.setProperty('--b', b.toFixed(3)); st.style.setProperty('--c', c.toFixed(3));
+    const phase = c > 0.5 ? 3 : b > 0.5 ? 2 : a > 0.5 ? 1 : 0;
+    const prog = Math.round(p * 100);
+    if (phase !== this.state.phase || prog !== this.state.prog) this.setState({ phase, prog });
+  }
+  initParticles(reduce) {
+    const cv = document.getElementById('bg-particles');
+    if (!cv) return;
+    const ctx = cv.getContext('2d');
+    const cols = ['#f5e6c8', '#e2c896', '#d4b483', '#b48a4a', '#fff7e6'];
+    const m = { x: -999, y: -999 };
+    let pts = [], W = 0, H = 0;
+    const build = () => {
+      const r = cv.getBoundingClientRect();
+      W = Math.max(1, Math.floor(r.width)); H = Math.max(1, Math.floor(r.height));
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      cv.width = W * dpr; cv.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const off = document.createElement('canvas');
+      off.width = W; off.height = H;
+      const o = off.getContext('2d');
+      const fs = Math.min(H * 0.95, W / 2.6);
+      o.fillStyle = '#fff';
+      o.font = 'italic 500 ' + fs + 'px "Bodoni Moda", serif';
+      o.textBaseline = 'middle';
+      o.fillText('Bags', 10, H / 2);
+      const data = o.getImageData(0, 0, W, H).data;
+      const step = Math.max(2, Math.round(W / 300));
+      const old = pts;
+      pts = [];
+      for (let y = 0; y < H; y += step) {
+        for (let x = 0; x < W; x += step) {
+          if (data[(y * W + x) * 4 + 3] > 120) {
+            const q = old[pts.length];
+            pts.push({ x: q ? q.x : (reduce ? x : W / 2 + (Math.random() - 0.5) * 30), y: q ? q.y : (reduce ? y : -30 - Math.random() * 60), tx: x, ty: y, vx: 0, vy: 0, c: cols[(Math.random() * cols.length) | 0], s: Math.random() * 6 });
+          }
+        }
+      }
+    };
+    build();
+    this.partRO = new ResizeObserver(() => build());
+    this.partRO.observe(cv);
+    cv.addEventListener('pointermove', (e) => { const r = cv.getBoundingClientRect(); m.x = e.clientX - r.left; m.y = e.clientY - r.top; });
+    cv.addEventListener('pointerleave', () => { m.x = -999; m.y = -999; });
+    const loop = (tm) => {
+      ctx.clearRect(0, 0, W, H);
+      for (const q of pts) {
+        q.vx += (q.tx - q.x) * 0.014; q.vy += (q.ty - q.y) * 0.014;
+        const dx = q.x - m.x, dy = q.y - m.y, d = Math.hypot(dx, dy);
+        if (d < 80 && d > 0) { const f = (80 - d) / 80 * 4; q.vx += dx / d * f; q.vy += dy / d * f; }
+        q.vx *= 0.84; q.vy *= 0.84; q.x += q.vx; q.y += q.vy;
+        ctx.globalAlpha = 0.65 + 0.35 * Math.sin(tm / 400 + q.s);
+        ctx.fillStyle = q.c;
+        ctx.fillRect(q.x, q.y, 1.8, 1.8);
+      }
+      ctx.globalAlpha = 1;
+      this.raf = requestAnimationFrame(loop);
+    };
+    this.raf = requestAnimationFrame(loop);
+  }
+  naira(n) { return '₦' + n.toLocaleString('en-NG'); }
+  pickStyle(st, col) { clearTimeout(this.bt); this.setState({ style: st, burst: null }, () => this.setState({ burst: col })); this.bt = setTimeout(() => this.setState({ burst: null }), 1300); }
+  open(i) { if (this.items[i].stock === 0) return; this.setState({ qv: i, qty: 1 }); }
+  renderVals() {
+    const s = this.state;
+    const tf = (k, r) => 'translate3d(' + (s.mx * k).toFixed(1) + 'px,' + (s.my * k).toFixed(1) + 'px,0) rotate(' + r + 'deg)';
+    const visible = this.items.map((it) => (s.style === 'all' || it.style === s.style) && (!s.inStock || it.stock > 0));
+    const idx = this.items.map((_, i) => i);
+    if (s.sort === 'low') idx.sort((a, b) => this.items[a].price - this.items[b].price);
+    if (s.sort === 'high') idx.sort((a, b) => this.items[b].price - this.items[a].price);
+    const out = {};
+    idx.forEach((i, pos) => { out['o' + i] = pos; });
+    this.items.forEach((_, i) => { out['d' + i] = visible[i] ? 'block' : 'none'; out['qv' + i] = () => this.open(i); out['qi' + i] = s.qv === i ? 'block' : 'none'; });
+    const on = 'background: #d4b483; color: #1f1608; border-color: #d4b483';
+    const q = s.qv >= 0 ? this.items[s.qv] : null;
+    const ex = s.exploded;
+    return Object.assign(out, this.cartVals(), {
+      strip: '·:·.:*:.·:·  ❦  TOTES  ·  CROSSBODY  ·  TOP HANDLE  ❦  '.repeat(8),
+      showBurst: !!s.burst, burstColor: s.burst || '#d4b483',
+      onMove: (e) => { const r = e.currentTarget.getBoundingClientRect(); this.setState({ mx: (e.clientX - r.left) / r.width - 0.5, my: (e.clientY - r.top) / r.height - 0.5 }); },
+      pA: tf(-40, 5), pB: tf(-70, -4), pC: tf(-25, -8),
+      cA: 'Vault 01', cB: 'Dial ' + Math.min(100, Math.round(s.prog * 3)) + '%', cC: '6 bags inside', cD: s.phase >= 2 ? 'Unlocked' : 'Locked',
+      phases: ['Dial', 'Bolts', 'Door', 'Enter'].map((l, i) => ({ label: l, style: i === s.phase ? 'background: #d4b483; color: #1f1608' : 'color: #b8a684' })),
+      stTote: () => this.pickStyle('tote', '#a8662f'), stCross: () => this.pickStyle('cross', '#d4b483'), stTop: () => this.pickStyle('top', '#8a1736'), stAll: () => this.pickStyle('all', '#2a2013'),
+      slide: s.slide, clip: (100 - s.slide) + '%', handle: s.slide + '%', onSlide: (e) => this.setState({ slide: +e.target.value }),
+      styles: [['all', 'All'], ['tote', 'Totes'], ['cross', 'Crossbody'], ['top', 'Top handle']].map((c) => ({ label: c[1], on: s.style === c[0], style: s.style === c[0] ? on : '', pick: () => this.setState({ style: c[0] }) })),
+      inStock: s.inStock, stockStyle: s.inStock ? on : '', toggleStock: () => this.setState({ inStock: !s.inStock }),
+      sort: s.sort, onSort: (e) => this.setState({ sort: e.target.value }),
+      empty: visible.filter(Boolean).length === 0, reset: () => this.setState({ style: 'all', inStock: false }),
+      notify: () => this.setState({ notify: true }), notifyLabel: s.notify ? 'We will message you when it is back' : 'Notify me when it is back',
+      exploded: ex, exLabel: ex ? 'Put it back together' : 'Pull it apart', toggleEx: () => this.setState({ exploded: !s.exploded }),
+      exHandle: ex ? 'translateY(-60px)' : 'none', exStrap: ex ? 'translateX(-60px)' : 'none', exLining: ex ? 'translate(70px,-40px)' : 'none', exFlap: ex ? 'translateY(-30px) rotate(-3deg)' : 'none', exClasp: ex ? 'translate(40px,70px)' : 'none',
+      qvOpen: !!q, closeQv: () => this.setState({ qv: -1 }),
+      qName: q ? q.name : '', qPrice: q ? this.naira(q.price) : '', qDesc: q ? q.desc : '',
+      qStock: q ? (q.stock <= 2 ? 'Only ' + q.stock + ' left' : q.stock + ' available') : '',
+      qMax: q ? q.stock : 0, qty: s.qty,
+      dec: () => this.setState({ qty: Math.max(1, s.qty - 1) }),
+      inc: () => this.setState({ qty: Math.min(q ? q.stock : 1, s.qty + 1) }),
+      addQv: () => { if (!q) return; this.setState({ qv: -1 }); this.cartAddMany([{ id: 'bag-' + s.qv, name: q.name, size: '', price: q.price, qty: s.qty, max: q.stock, cat: 'Bags', img: q.img }]); },
+      waLink: q ? 'https://wa.me/?text=' + encodeURIComponent('Hi Nae, I would like the ' + q.name + ', quantity ' + s.qty + ' (' + this.naira(q.price * s.qty) + ')') : 'https://wa.me/'
+    });
+  }
+}
+</script>
+</body>
+</html>
